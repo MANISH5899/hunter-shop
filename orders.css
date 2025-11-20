@@ -1,0 +1,29 @@
+body {
+    background: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+.order-title {
+    font-weight: 600;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+.list-group-item {
+    background: #fafafa;
+    border: none;
+    border-bottom: 1px solid #eaeaea;
+    padding: 12px;
+}
+
+h3 {
+    font-weight: 700;
+}
+
+.badge {
+    font-size: 14px;
+    padding: 6px 10px;
+    border-radius: 6px;
+}

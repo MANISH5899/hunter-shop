@@ -1,0 +1,29 @@
+body {
+    background: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+.success-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.success-card {
+    width: 450px;
+    border-radius: 12px;
+    padding: 20px;
+    background: #fff;
+}
+
+.text-success {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.details-box {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+}

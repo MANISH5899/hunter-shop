@@ -1,0 +1,22 @@
+body {
+    background: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+h3 {
+    font-weight: 600;
+}
+
+.table {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table th {
+    text-align: center;
+}
+
+.table td {
+    vertical-align: middle;
+}

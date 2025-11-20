@@ -1,0 +1,21 @@
+/* styles.css - small UI overrides */
+body { font-family: "Segoe UI", Roboto, Arial, sans-serif; }
+
+.card-img-top {
+  object-fit: cover;
+  height: 180px;
+}
+
+.add-btn {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #ff5722;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.add-btn:hover { background: #e64a19; }
+
+.navbar-brand { font-weight: 700; letter-spacing: .3px; }

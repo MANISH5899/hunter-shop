@@ -1,0 +1,16 @@
+body {
+    background: #f8f9fa;
+}
+
+table {
+    background: white;
+    border-radius: 8px;
+}
+
+h3 {
+    font-weight: 600;
+}
+
+select {
+    min-width: 160px;
+}
